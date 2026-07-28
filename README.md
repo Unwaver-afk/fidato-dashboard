@@ -1,4 +1,4 @@
-# 🛡️ Fidato Dashboard
+#  Fidato Dashboard
 
 **A cybersecurity operations dashboard that turns your IT security reports into actionable, visual intelligence — powered by local AI.**
 
@@ -6,21 +6,21 @@ Fidato Dashboard is built for managed IT service providers (MSPs) who need to tr
 
 ---
 
-## ✨ What Can It Do?
+##  What Can It Do?
 
 | Feature | Description |
 |---|---|
-| **📤 Smart Upload** | Drag & drop PDF, Excel, or JSON files. The system automatically extracts company names, assets, users, and security metrics. |
-| **📊 Security Dashboard** | Visual breakdown of threats, patch status, phishing training results, and backup health — with charts, KPIs, and searchable tables. |
-| **💻 Asset Tracking** | Full device inventory with End-of-Life (EOL) risk scoring. See which devices are approaching end-of-support at a glance. |
-| **👥 User Management** | Directory of all users with sign-in status, assigned products, and anomaly detection for unusual access patterns. |
-| **🤖 AI Query** | Ask natural language questions like *"How many high-risk assets do we have?"* and get answers grounded in your actual data. |
-| **🏢 Multi-Company** | Manage multiple client companies from one dashboard. Upload reports for different clients and switch between them with a dropdown. |
-| **🌗 Dark / Light Mode** | Toggle between a sleek dark theme and a clean light theme. Your preference is saved automatically. |
+| ** Smart Upload** | Drag & drop PDF, Excel, or JSON files. The system automatically extracts company names, assets, users, and security metrics. |
+| ** Security Dashboard** | Visual breakdown of threats, patch status, phishing training results, and backup health — with charts, KPIs, and searchable tables. |
+| ** Asset Tracking** | Full device inventory with End-of-Life (EOL) risk scoring. See which devices are approaching end-of-support at a glance. |
+| ** User Management** | Directory of all users with sign-in status, assigned products, and anomaly detection for unusual access patterns. |
+| ** AI Query** | Ask natural language questions like *"How many high-risk assets do we have?"* and get answers grounded in your actual data. |
+| ** Multi-Company** | Manage multiple client companies from one dashboard. Upload reports for different clients and switch between them with a dropdown. |
+| ** Dark / Light Mode** | Toggle between a sleek dark theme and a clean light theme. Your preference is saved automatically. |
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -46,9 +46,9 @@ docker-compose up --build -d
 ```
 
 This starts three services:
-- 🌐 **Web UI** at [http://localhost:3000](http://localhost:3000)
-- ⚙️ **API Server** at [http://localhost:8000](http://localhost:8000)
-- 🧠 **AI Engine (Ollama)** at [http://localhost:11434](http://localhost:11434)
+-  **Web UI** at [http://localhost:3000](http://localhost:3000)
+-  **API Server** at [http://localhost:8000](http://localhost:8000)
+-  **AI Engine (Ollama)** at [http://localhost:11434](http://localhost:11434)
 
 > **First run?** The AI engine will automatically download the required models (~4 GB). This happens once in the background — the dashboard is usable immediately, but AI queries will work after the download completes.
 
@@ -124,7 +124,7 @@ Use the **company selector** in the sidebar to switch between different client c
 
 ---
 
-## 🏗️ Project Structure
+##  Project Structure
 
 ```
 fidato-dashboard/
@@ -160,7 +160,7 @@ fidato-dashboard/
 
 ---
 
-## 🔧 Tech Stack
+##  Tech Stack
 
 | Layer | Technologies |
 |---|---|
@@ -176,7 +176,7 @@ This is a cybersecurity platform. The data includes device inventories, employee
 
 ---
 
-## 🔌 API Endpoints
+##  API Endpoints
 
 | Method | Endpoint | Description |
 |---|---|---|
@@ -194,7 +194,7 @@ This is a cybersecurity platform. The data includes device inventories, employee
 
 ---
 
-## 🐛 Troubleshooting
+##  Troubleshooting
 
 **Dashboard shows "Unable to load dashboard":**
 - The API server might still be starting. Wait a few seconds and refresh.
@@ -217,7 +217,7 @@ docker-compose up --build -d
 
 ---
 
-## 📄 License
+##  License
 
 This project was built as an internal tool for Fidato Services during a summer internship.
 
