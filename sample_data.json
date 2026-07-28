@@ -1,0 +1,160 @@
+{
+  "assets": [
+    {
+      "device_name": "MacBook Pro-JohnDoe",
+      "assigned_user": "John Doe",
+      "device_type": "Laptop",
+      "model": "MacBook Pro 14-inch, 2023",
+      "serial_number": "C02ZK9T3MD6R",
+      "os": "macOS Sonoma 14.2",
+      "eol_date": "2028-11-01"
+    },
+    {
+      "device_name": "Dell-XPS-JaneSmith",
+      "assigned_user": "Jane Smith",
+      "device_type": "Laptop",
+      "model": "Dell XPS 15 9530",
+      "serial_number": "DELL-8G9H2J",
+      "os": "Windows 11 Pro",
+      "eol_date": "2027-05-15"
+    },
+    {
+      "device_name": "Lenovo-T14-TechOps",
+      "assigned_user": "Michael Chen",
+      "device_type": "Laptop",
+      "model": "ThinkPad T14 Gen 4",
+      "serial_number": "PF4Z9L2K",
+      "os": "Ubuntu 22.04 LTS",
+      "eol_date": "2027-08-30"
+    },
+    {
+      "device_name": "MacBook Air-SMarketing",
+      "assigned_user": "Sarah Jones",
+      "device_type": "Laptop",
+      "model": "MacBook Air M2",
+      "serial_number": "C02Z1234ABC1",
+      "os": "macOS Ventura 13.5",
+      "eol_date": "2027-06-01"
+    },
+    {
+      "device_name": "Server-DB-Prod",
+      "assigned_user": "System",
+      "device_type": "Server",
+      "model": "PowerEdge R750",
+      "serial_number": "PE-750-XYZ-01",
+      "os": "Red Hat Enterprise Linux 9",
+      "eol_date": "2029-12-31"
+    },
+    {
+      "device_name": "iPhone14-Corp-JD",
+      "assigned_user": "John Doe",
+      "device_type": "Mobile",
+      "model": "iPhone 14 Pro",
+      "serial_number": "F12ABCDEFG",
+      "os": "iOS 17.1",
+      "eol_date": "2026-09-01"
+    },
+    {
+      "device_name": "Surface-Pro-Ex1",
+      "assigned_user": "Robert Taylor",
+      "device_type": "Tablet",
+      "model": "Surface Pro 9",
+      "serial_number": "SP9-88223311",
+      "os": "Windows 11 Pro",
+      "eol_date": "2026-10-15"
+    },
+    {
+      "device_name": "Legacy-WinServer",
+      "assigned_user": "System",
+      "device_type": "Server",
+      "model": "HP ProLiant DL380",
+      "serial_number": "HP-DL380-LEGACY",
+      "os": "Windows Server 2012 R2",
+      "eol_date": "2023-10-10"
+    },
+    {
+      "device_name": "Mac-Mini-BuildNode",
+      "assigned_user": "System",
+      "device_type": "Desktop",
+      "model": "Mac mini M2 Pro",
+      "serial_number": "C02BUILDNODE",
+      "os": "macOS Sonoma 14.1",
+      "eol_date": "2029-01-01"
+    },
+    {
+      "device_name": "iPad-Air-Design",
+      "assigned_user": "Emily Davis",
+      "device_type": "Tablet",
+      "model": "iPad Air 5th Gen",
+      "serial_number": "IPAD-A5-9988",
+      "os": "iPadOS 17.2",
+      "eol_date": "2027-03-01"
+    }
+  ],
+  "users": [
+    {
+      "first_name": "John",
+      "last_name": "Doe",
+      "email": "jdoe@example.com",
+      "contact_type": "Employee",
+      "sign_in_allowed": true,
+      "assigned_products": "Google Workspace, Slack, Jira"
+    },
+    {
+      "first_name": "Jane",
+      "last_name": "Smith",
+      "email": "jsmith@example.com",
+      "contact_type": "Employee",
+      "sign_in_allowed": true,
+      "assigned_products": "Microsoft 365, Slack, Salesforce"
+    },
+    {
+      "first_name": "Michael",
+      "last_name": "Chen",
+      "email": "mchen@example.com",
+      "contact_type": "Contractor",
+      "sign_in_allowed": true,
+      "assigned_products": "Google Workspace, GitHub Enterprise, AWS Access"
+    },
+    {
+      "first_name": "Sarah",
+      "last_name": "Jones",
+      "email": "sjones@example.com",
+      "contact_type": "Employee",
+      "sign_in_allowed": true,
+      "assigned_products": "Google Workspace, Figma, Adobe CC"
+    },
+    {
+      "first_name": "Robert",
+      "last_name": "Taylor",
+      "email": "rtaylor@example.com",
+      "contact_type": "Executive",
+      "sign_in_allowed": true,
+      "assigned_products": "Microsoft 365, Zoom, Salesforce, Expensify"
+    },
+    {
+      "first_name": "Emily",
+      "last_name": "Davis",
+      "email": "edavis@example.com",
+      "contact_type": "Employee",
+      "sign_in_allowed": false,
+      "assigned_products": "Google Workspace (Suspended)"
+    },
+    {
+      "first_name": "Alice",
+      "last_name": "Wong",
+      "email": "awong@example.com",
+      "contact_type": "Contractor",
+      "sign_in_allowed": false,
+      "assigned_products": "Jira"
+    },
+    {
+      "first_name": "System",
+      "last_name": "Admin",
+      "email": "admin@example.com",
+      "contact_type": "Service Account",
+      "sign_in_allowed": true,
+      "assigned_products": "AWS Admin, Google Workspace Admin"
+    }
+  ]
+}

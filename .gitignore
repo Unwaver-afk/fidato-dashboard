@@ -1,0 +1,35 @@
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+
+# Build output
+dist/
+
+# Runtime data
+chroma_db/
+ollama_data/
+fidato.db
+fidato.db-wal
+fidato.db-shm
+
+# Environment
+.env
+
+# IDE / Editor
+.antigravity/
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test / scratch files
+test_cancel.py
+test_cancel_job.py
+scratch_gen_excel.py
+package-lock.json
